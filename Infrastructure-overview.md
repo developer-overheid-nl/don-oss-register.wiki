@@ -3,10 +3,11 @@
 	- https://github.com/italia/publiccode-crawler/tree/main
 
 **OSS-API**: the API for storing `publishers` and `softwareProjects`
-	- https://github.com/italia/developers-italia-api?tab=readme-ov-file
-	- https://elements-demo.stoplight.io/?spec=https://raw.githubusercontent.com/italia/developers-italia-api/main/developers-italia.oas.yaml
-	- https://api.developers.italia.it/v1/publishers
-	- https://api.developers.italia.it/v1/software
+
+- https://github.com/italia/developers-italia-api?tab=readme-ov-file
+- https://elements-demo.stoplight.io/?spec=https://raw.githubusercontent.com/italia/developers-italia-api/main/developers-italia.oas.yaml
+- https://api.developers.italia.it/v1/publishers
+- https://api.developers.italia.it/v1/software
 
 ```mermaid  
 sequenceDiagram

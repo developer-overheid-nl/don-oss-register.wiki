@@ -41,7 +41,6 @@ Beide componenten kunnen we inzetten voor wat we willen, namelijk;
 - Bijbouwen search query parameter.
 - Template bouwen met properties uit de publiccode.yml.
 - De property "**Bijgewerkt**" komt te vervallen, wat vertelt dit?
-	- Ook stars, forks, issues en PR's komen te vervallen. Focussen op belangrijkere data.
 
 ## Roadmap later
 - Net tonen en ophalen van de bijbehorende organisatie middels TOOI url.

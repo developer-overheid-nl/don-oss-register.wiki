@@ -2,7 +2,7 @@
 **Crawler**: the publiccode.yml crawler
 	- https://github.com/italia/publiccode-crawler/tree/main
 
-**OSS-API**: the API for storing `publishers` and `softwareProjects`
+**OSS-API**: the API for storing `publishers` and `softwareProjects` (op basis van: https://github.com/italia/developers-italia-api?tab=readme-ov-file)
 
 **Publiccode.yml parser**: https://github.com/italia/publiccode-parser-go
 

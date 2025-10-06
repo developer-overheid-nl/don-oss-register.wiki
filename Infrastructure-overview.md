@@ -4,6 +4,8 @@
 
 **OSS-API**: the API for storing `publishers` and `softwareProjects`
 
+**Publiccode.yml parser**: https://github.com/italia/publiccode-parser-go
+
 - https://github.com/italia/developers-italia-api?tab=readme-ov-file
 - https://elements-demo.stoplight.io/?spec=https://raw.githubusercontent.com/italia/developers-italia-api/main/developers-italia.oas.yaml
 - https://api.developers.italia.it/v1/publishers

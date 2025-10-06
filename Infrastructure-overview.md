@@ -29,7 +29,7 @@ Beide componenten kunnen we inzetten voor wat we willen, namelijk;
 
 ## Wat missen we
 - Geen string query paramter: er is geen manier om te filteren op basis van een string query op het endpoint `software`.
-- De publiccode.yml wordt niet geparsed, lijkt me wel slim om dit in de API zelf te doen, en niet in de front-end. Deze wordt terug gegeven als string onder `publiccodeYml`. 
+- De publiccode.yml wordt niet geparsed, dit moeten we nog doen met [publiccode-parser-go](https://github.com/italia/publiccode-parser-go)
 - Er is geen manier om te filteren op basis van organisatie. Dit zouden we moeten bouwen door het toevoegen van  het ophalen van organisatieData aan de hand van de organizationURL in de publiccode.yml.
 
 ## Wat werkt er out of the box?
